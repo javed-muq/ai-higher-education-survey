@@ -1,0 +1,6 @@
+{
+  "name": "AI Technology Use in Higher Education Survey",
+  "description": "Academic research survey examining personality, institutional culture, technological factors, trust in AI, and behavioral intentions in higher education institutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

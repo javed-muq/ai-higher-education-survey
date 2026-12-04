@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: uog-ai-survey
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: RESEARCHER_USERNAME
+        sync: false
+      - key: RESEARCHER_PASSWORD
+        sync: false
